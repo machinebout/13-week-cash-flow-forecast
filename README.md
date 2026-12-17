@@ -38,7 +38,12 @@ Thirteen weeks is one quarter. It is long enough to see a payroll run, a tax pay
 
 ## Lowpoint Pro
 
-The free template makes you add up each week by hand. [**Lowpoint Pro**](https://machinebout.gumroad.com/l/lowpoint-cash-flow-forecast) (US$29, one-time) adds an invoice schedule and a bill schedule of 100 rows each: you list every invoice and bill once with its date, and the workbook places each one in the right week by itself, together with repeating costs such as payroll and rent. Full refund if it does not open or calculate in your Excel.
+The free template makes you add up each week by hand. [**Lowpoint Pro**](https://machinebout.gumroad.com/l/lowpoint-cash-flow-forecast) (US$29, one-time) is two files:
+
+- **The Pro workbook** adds an invoice schedule and a bill schedule of 100 rows each: you list every invoice and bill once with its date, and the workbook places each one in the right week by itself, together with repeating costs such as payroll and rent.
+- **The Pro app** is a single HTML file that runs offline in your browser. It adds a stress test (customers pay 1 to 4 weeks late, money in 10% to 50% lower, an unexpected cost in a week you choose), forecast files you can save and reopen, and a print layout.
+
+Full refund if either file does not open or calculate for you.
 
 ## Licence
 
