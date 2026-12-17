@@ -13,6 +13,10 @@ A 13-week cash flow forecast answers one question for a small business: **in whi
 | [`13-week-cash-flow-forecast-lite.xlsx`](13-week-cash-flow-forecast-lite.xlsx) | The free template. One sheet: 13 weekly columns, cash in, cash out, closing balance, a safety buffer check, a summary of the lowest week, and a chart. Standard `.xlsx`, no macros. |
 | [Lowpoint, the browser app](https://machinebout.github.io/lowpoint/) | Free. Enter invoices, bills, payroll and rent; it shows the balance week by week and names the week you run short. Runs entirely in your browser: nothing is uploaded, no sign-up. |
 | [How to fill in the template](https://machinebout.github.io/lowpoint/13-week-cash-flow-forecast-template/) | A plain guide: what goes in each row, the mistakes that make a forecast wrong, and a weekly routine of about 20 minutes. |
+| [Worked example](https://machinebout.github.io/lowpoint/13-week-cash-flow-forecast-example/) | The sample business week by week: the week that drops below the buffer, why a monthly forecast misses it, and two ways to fix it. |
+| [Cash runway calculator](https://machinebout.github.io/lowpoint/cash-runway-calculator/) | Months and weeks of cash left, the date it runs out, and what a cost cut or sales increase changes. |
+| [Can I make payroll?](https://machinebout.github.io/lowpoint/payroll-cash-check/) | A two-minute check of the balance after payroll day in the worst, expected and best case. |
+| [Cash flow forecast for UAE businesses](https://machinebout.github.io/lowpoint/cash-flow-forecast-uae/) | Where VAT, corporate tax, rent cheques and payroll go in the forecast. |
 
 ## How to use the template
 
