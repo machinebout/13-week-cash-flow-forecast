@@ -16,6 +16,9 @@ A 13-week cash flow forecast answers one question for a small business: **in whi
 | [Worked example](https://machinebout.github.io/lowpoint/13-week-cash-flow-forecast-example/) | The sample business week by week: the week that drops below the buffer, why a monthly forecast misses it, and two ways to fix it. |
 | [Cash runway calculator](https://machinebout.github.io/lowpoint/cash-runway-calculator/) | Months and weeks of cash left, the date it runs out, and what a cost cut or sales increase changes. |
 | [Can I make payroll?](https://machinebout.github.io/lowpoint/payroll-cash-check/) | A two-minute check of the balance after payroll day in the worst, expected and best case. |
+| [Days cash on hand calculator](https://machinebout.github.io/lowpoint/days-cash-on-hand-calculator/) | How many days your cash covers your operating costs with no money coming in, and the cash needed to reach a target. |
+| [DSO](https://machinebout.github.io/lowpoint/dso-calculator/), [DPO](https://machinebout.github.io/lowpoint/dpo-calculator/) and [DIO](https://machinebout.github.io/lowpoint/dio-calculator/) calculators | Days to get paid, days you take to pay and days stock sits, each with the cash one day is worth. |
+| [Cash conversion cycle calculator](https://machinebout.github.io/lowpoint/cash-conversion-cycle-calculator/) | DIO + DSO - DPO: the days between paying suppliers and being paid, and the cash tied up in working capital. |
 | [Cash flow forecast for UAE businesses](https://machinebout.github.io/lowpoint/cash-flow-forecast-uae/) | Where VAT, corporate tax, rent cheques and payroll go in the forecast. |
 
 ## How to use the template
